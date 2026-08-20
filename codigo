@@ -1,0 +1,22 @@
+print("¡Hola! Bienvenido a mi diccionario de palabras.")
+print("Escribe una palabra en MAYÚSCULAS para conocer su significado.")
+print("Puedes consultar 5 palabras.\n")
+
+meme_dict = {
+    "LOL": "Una respuesta a algo gracioso",
+    "CRINGE": "Algo raro o embarazoso",
+    "ROFL": "Una respuesta a una broma",
+    "SHEESH": "Ligera desaprobación",
+    "CREEPY": "Aterrador o siniestro",
+    "AGGRO": "Ponerse agresivo o enojado"
+}
+
+for i in range(5):
+    word = input("Escribe una palabra: ")
+
+    if word in meme_dict:
+        print("Significado:", meme_dict[word])
+    else:
+        print("Lo siento, esa palabra no está en mi diccionario.")
+
+print("¡Gracias por usar mi diccionario!")
